@@ -1,10 +1,10 @@
-# SwiftRemit — Smart Contracts
+# Nexum — Smart Contracts
 
-Solidity contracts for the SwiftRemit escrow remittance system, built with Hardhat.
+Solidity contracts for the Nexum escrow remittance system, built with Hardhat.
 
 ## Contracts
 
-### `SwiftRemit.sol`
+### `Nexum.sol`
 The core escrow contract. Key responsibilities:
 
 - **Agent registration** — owner registers agents with a USDC stake as collateral
@@ -76,7 +76,7 @@ npm run typechain
 ## Contract Architecture
 
 ```
-SwiftRemit
+Nexum
 ├── Ownable          (OpenZeppelin)
 ├── ReentrancyGuard  (OpenZeppelin)
 ├── Pausable         (OpenZeppelin)

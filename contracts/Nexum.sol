@@ -8,12 +8,12 @@ import "@openzeppelin/contracts/utils/ReentrancyGuard.sol";
 import "@openzeppelin/contracts/utils/Pausable.sol";
 
 /**
- * @title SwiftRemit
+ * @title Nexum
  * @notice Escrow-based cross-border remittance using USDC stablecoin.
  *         Senders lock USDC in escrow; registered agents claim and fulfill
  *         fiat payouts; the contract releases funds to agents upon confirmation.
  */
-contract SwiftRemit is Ownable, ReentrancyGuard, Pausable {
+contract Nexum is Ownable, ReentrancyGuard, Pausable {
     using SafeERC20 for IERC20;
 
     // ─── Constants ────────────────────────────────────────────────────────────

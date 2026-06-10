@@ -25,12 +25,12 @@ async function main() {
   const feeRecipient = process.env.FEE_RECIPIENT || deployer.address;
   const platformFeeBps = 100; // 1%
 
-  const SwiftRemit = await ethers.getContractFactory("SwiftRemit");
-  const swiftRemit = await SwiftRemit.deploy(usdcAddress, feeRecipient, platformFeeBps);
-  await swiftRemit.waitForDeployment();
+  const Nexum = await ethers.getContractFactory("Nexum");
+  const nexum = await Nexum.deploy(usdcAddress, feeRecipient, platformFeeBps);
+  await nexum.waitForDeployment();
 
-  const contractAddress = await swiftRemit.getAddress();
-  console.log("SwiftRemit deployed to:", contractAddress);
+  const contractAddress = await nexum.getAddress();
+  console.log("Nexum deployed to:", contractAddress);
   console.log("Fee:", platformFeeBps, "bps");
   console.log("Fee recipient:", feeRecipient);
 }
